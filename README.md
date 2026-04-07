@@ -63,5 +63,13 @@ root/
 
 - [ ] Phase 4: Containerize the application using Docker for standardized environment deployment.
 
-Author: Crenz Arevalo
-Role: Aspiring Front- End Web Developer
+## 🏆 30 JavaScript Projects Challenge
+> **Current Status:** 01 / 30 Completed  
+> **Goal:** Master the DOM, State Management, and Asynchronous JS.
+
+- [x] **Project 1: Color Flipper** - Exploring Hexadecimal generation and DOM selection. (Current)
+- [ ] **Project 2: Counter** - Focusing on State Management and Event Listeners. (In Progress)
+- [ ] **Project 3: Review Carousel** - Working with Objects and Data Arrays. (In Progress)
+
+**Author:** Crenz Arevalo  
+*Aspiring Front-End Web Developer*
